@@ -23,7 +23,11 @@ BOM:
 | 12 | led | ws2812b |
 | 1 | stm32 | stm32f072cbt6 |
 | 1 | voltage regulator | XC6206 |
-| 1 | usb c | USB_C_HRO_TYPE-C-31-M-12 |  
+| 1 | usb c | USB_C_HRO_TYPE-C-31-M-12 |
+|1| total pcba with all those parts | 170$|
+| 21 | mx switch | . |
+| 21 | keycaps | . |
+| total | 200$ | . |
 ---
   
 this should cost about 150$
