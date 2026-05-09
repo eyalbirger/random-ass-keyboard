@@ -24,16 +24,16 @@ BOM:
 | 1 | stm32 | stm32f072cbt6 |
 | 1 | voltage regulator | XC6206 |
 | 1 | usb c | USB_C_HRO_TYPE-C-31-M-12 |
-|1| total pcba with all those parts | 170$|
-| 21 | mx switch | . |
-| 21 | keycaps | . |
-| total | 200$ | . |
+|1| total pcba with all those parts + shipping | 170$|
+| 21 | mx switch | 10$ |
+| 21 | keycaps | 10$ |
+| total |  | 200$ |
 ---
   
 this should cost about 150$
-![alt text](image-1.png)  
+![alt text](photos_for_readme/image-1.png)  
 this is the board.
 you should have the pcb seperated from the plate and back.
 you should assemble them with m2 screws and then put the switches in.
-![alt text](image.png)  
+![alt text](photos_for_readme/image.png)  
 qmk firmware will be coming shortly
